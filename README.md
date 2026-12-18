@@ -27,7 +27,7 @@ Aspiring IT Support & Cybersecurity Professional
 
 <h2>📚 Currently Learning</h2>
 
-- SC-300
+- SC-300 Certification
 - Active Directory Administration
 - PowerShell Scripting
 - IT Support & System Troubleshooting
