@@ -22,11 +22,12 @@ Aspiring IT Support & Cybersecurity Professional
 
 <h2>📚 Certification </h2>
 
+- CompTIA Security+
 - CompTIA A+
 
 <h2>📚 Currently Learning</h2>
 
-- CompTIA Security+
+- SC-300
 - Active Directory Administration
 - PowerShell Scripting
 - IT Support & System Troubleshooting
