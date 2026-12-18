@@ -23,9 +23,7 @@ Aspiring IT Support & Cybersecurity Professional
 <h2>📚 Certification </h2>
 
 - [CompTIA Security+](./CompTIA%20Security%2B%20ce%20certificate.pdf)
-- [CompTIA A+](./CompTIA%20A%2B%20ce%20certificate-2.pdf)
-
-<h2>📚 Currently Learning</h2>
+- [CompTIA A+](./CompTIA%20A%2B%20ce%20certificate-2.pdf)<h2>📚 Currently Learning</h2>
 
 - SC-300 Certification
 - Active Directory Administration
